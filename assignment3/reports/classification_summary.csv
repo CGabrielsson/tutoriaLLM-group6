@@ -1,0 +1,7 @@
+filename,report_text,classification
+report1.txt,The application crashes when I upload a picture.,bug
+report2.txt,How do I change my password?,question
+report3.txt,I would like to have a dark mode.,petition
+report4.txt,My settings are not saved when I restart the application.,bug
+report5.txt,Could you add support for exporting documents as PDF files?,petition
+report6.txt,Where can I find my previous orders?,question
